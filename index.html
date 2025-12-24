@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر بسيط</title>
+<link rel="manifest" href="manifest.json">
+<style>
+/* قواعد ذهبية */
+*{box-sizing:border-box}
+img{max-width:100%;height:auto;display:block}
+
+/* خلفية ونص */
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f5f5f5;
+  color:#000;
+}
+
+/* حاوية */
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:16px;
+}
+
+/* بانر */
+.hero{
+  background:#000;
+  color:#fff;
+  padding:24px;
+  border-radius:12px;
+}
+
+/* بطاقة منتج */
+.card{
+  background:#fff;
+  border-radius:12px;
+  padding:16px;
+  margin-top:16px;
+  display:flex;
+  gap:16px;
+  align-items:center;
+}
+
+/* صورة المنتج */
+.card img{
+  width:100px;
+}
+
+/* زر */
+.btn{
+  background:#000;
+  color:#fff;
+  border:none;
+  padding:8px 16px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* تجاوب */
+@media(max-width:600px){
+  .card{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .card img{
+    width:120px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="hero">
+    <h3>متجر متجاوب</h3>
+    <p>مثال صح بدون تخريب</p>
+  </div>
+
+  <div class="card">
+    <img src="https://i.suar.me/lp2JX/m" alt="منتج">
+    <div>
+      <h4>السعر: ٢٢٥</h4>
+      <p>الكمية: 1</p>
+      <button class="btn">شراء</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
